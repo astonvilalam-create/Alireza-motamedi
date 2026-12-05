@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ONLINE SHOP | Creative Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">ONLINE<span>SHOP.</span></a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cart-button" onclick="showCart()">
+      BAG (<span id="cart-count">0</span>)
+    </button>
+  </header>
+
+  <div class="gold-particles" aria-hidden="true"></div>
+    <p class="subtitle">PREMIUM GRAPHIC DESIGN STUDIO</p>
+
+    <h1>Make Your Brand<br>
+      <span>Unforgettable.</span>
+    </h1>
+
+    <p class="description">
+      We create premium visual identities
+      for ambitious brands.
+    </p>
+    <div class="hero-visual">
+  <div class="gold-orb">
+    <div class="orb-shine"></div>
+  </div>
+  <div class="orbit orbit-a"></div>
+  <div class="orbit orbit-b"></div>
+  <span class="visual-label">CREATIVE ENERGY / 001</span>
+</div>
+
+    <a href="#services" class="main-button">
+      Explore Services ↗
+    </a>
+  </section><!-- PORTFOLIO SECTION -->
+
+<section class="portfolio" id="portfolio">
+
+  <div class="portfolio-heading">
+    <span class="subtitle">OUR CREATIVE WORK</span>
+    <h2>Selected <span>Projects.</span></h2>
+    <p>Creative ideas transformed into unforgettable designs.</p>
+  </div>
+
+  <div class="portfolio-filters">
+    <button class="filter-btn active" data-filter="all">All Works</button>
+    <button class="filter-btn" data-filter="branding">Branding</button>
+    <button class="filter-btn" data-filter="social">Social Media</button>
+    <button class="filter-btn" data-filter="poster">Posters</button>
+  </div>
+
+  <div class="portfolio-grid">
+
+    <article class="portfolio-card" data-category="branding">
+      <div class="project-art art-one">
+        <span>NOIR</span>
+        <small>PREMIUM BRAND IDENTITY</small>
+      </div>
+      <div class="project-info">
+        <span>01 / BRANDING</span>
+        <h3>Noir Identity</h3>
+        <p>Luxury brand identity design.</p>
+      </div>
+    </article>
+
+    <article class="portfolio-card" data-category="social">
+      <div class="project-art art-two">
+        <span>CREATE.</span>
+        <small>YOUR DIGITAL WORLD</small>
+      </div>
+      <div class="project-info">
+        <span>02 / SOCIAL MEDIA</span>
+        <h3>Creative Campaign</h3>
+        <p>Modern social media visuals.</p>
+      </div>
+    </article>
+
+    <article class="portfolio-card" data-category="poster">
+      <div class="project-art art-three">
+        <span>BE<br>ICONIC.</span>
+        <small>DESIGN WITHOUT LIMITS</small>
+      </div>
+      <div class="project-info">
+        <span>03 / POSTER</span>
+        <h3>Iconic Poster</h3>
+        <p>Bold and artistic poster design.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+  <section class="services" id="services">
+    <p class="subtitle">WHAT WE DO</p>
+    <h2>Our Services</h2>
+
+    <div class="service-grid">
+
+      <div class="service-card">
+        <h3>Logo Design</h3>
+        <p>Professional brand identity.</p>
+        <strong>€149</strong>
+        <button onclick="addToCart('Logo Design',149)">
+          Add to Bag +
+        </button>
+      </div>
+
+      <div class="service-card">
+        <h3>Social Media Design</h3>
+        <p>Creative social media graphics.</p>
+        <strong>€79</strong>
+        <button onclick="addToCart('Social Media Design',79)">
+          Add to Bag +
+        </button>
+      </div>
+
+      <div class="service-card">
+        <h3>Poster Design</h3>
+        <p>Premium poster and campaign design.</p>
+        <strong>€99</strong>
+        <button onclick="addToCart('Poster Design',99)">
+          Add to Bag +
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Let's Create Something Great.</h2>
+    <a href="mailto:hello@onlineshop.studio">
+      Contact Us ↗
+    </a>
+  </section>
+
+  <footer>
+    © 2026 ONLINE SHOP. All Rights Reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
