@@ -1,0 +1,455 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+/* ==============================
+   ESMAAD - MAIN DESIGN
+================================ */
+
+:root {
+    --green: #07864b;
+    --green-dark: #056b3b;
+    --green-light: #eaf7ef;
+    --text: #183b2b;
+    --muted: #829087;
+    --border: #e7eee9;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: #f4f7f5;
+    color: var(--text);
+    direction: rtl;
+}
+
+/* ==============================
+   HEADER
+================================ */
+
+.header {
+    height: 72px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4%;
+    box-shadow: 0 3px 18px #00000008;
+    position: relative;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--green);
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo-icon {
+    font-size: 27px;
+}
+
+nav {
+    display: flex;
+    gap: 38px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #637168;
+    font-size: 14px;
+    font-weight: 500;
+    transition: .25s;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.login-btn {
+    background: var(--green);
+    color: white;
+    border: none;
+    border-radius: 11px;
+    padding: 10px 25px;
+    font-weight: 600;
+}
+
+.login-btn:hover {
+    background: var(--green-dark);
+}
+
+/* ==============================
+   MAIN LAYOUT
+================================ */
+
+.main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 350px;
+    direction: ltr;
+    gap: 18px;
+    padding: 18px 22px;
+    height: calc(100vh - 112px);
+    min-height: 550px;
+}
+
+/* ==============================
+   MAP
+================================ */
+
+.map-section {
+    position: relative;
+    direction: rtl;
+    border-radius: 17px;
+    overflow: hidden;
+    background: #e6eee7;
+    box-shadow: 0 5px 22px #0000000c;
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+}
+
+.map-label {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    z-index: 500;
+    background: white;
+    padding: 11px 18px;
+    border-radius: 11px;
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 3px 15px #00000012;
+}
+
+/* ==============================
+   SIDEBAR
+================================ */
+
+.sidebar {
+    direction: rtl;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 23px;
+    box-shadow: 0 5px 22px #00000006;
+    overflow-y: auto;
+}
+
+.sidebar-heading {
+    margin-bottom: 23px;
+}
+
+.sidebar h1 {
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 9px;
+    color: var(--text);
+}
+
+.sidebar-heading p {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 2;
+}
+
+/* ==============================
+   SEARCH BOX
+================================ */
+
+.search-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px;
+    background: #fafcfb;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    transition: .25s;
+}
+
+.search-box input:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 4px #07864b12;
+}
+
+.search-box button {
+    width: 100%;
+    padding: 14px;
+    background: var(--green);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+.search-box button:hover {
+    background: var(--green-dark);
+}
+
+/* ==============================
+   FARE CARD
+================================ */
+
+.fare-card {
+    margin-top: 22px;
+    padding: 21px;
+    background: linear-gradient(145deg, #ffffff, #f1faf4);
+    border: 1px solid #e1efe5;
+    border-radius: 17px;
+    box-shadow: 0 5px 20px #00502808;
+}
+
+.fare-card h3 {
+    color: var(--green-dark);
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+.fare-distance {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.fare-distance strong {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.fare-price {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--green);
+    margin: 17px 0 8px;
+}
+
+.fare-price strong {
+    font-size: 29px;
+    font-weight: 800;
+}
+
+.fare-price span {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.fare-description {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 2;
+}
+
+.fare-card button {
+    width: 100%;
+    margin-top: 16px;
+    padding: 14px;
+    background: var(--green);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.fare-card button:hover {
+    background: var(--green-dark);
+}
+
+.fare-card button:disabled,
+.search-box button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+/* ==============================
+   LOCATION CARD
+================================ */
+
+.location-card {
+    margin-top: 20px;
+    padding: 16px;
+    background: #fbfcfb;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.location-icon {
+    font-size: 25px;
+}
+
+.location-card h3 {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.location-card p {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+/* ==============================
+   CURRENT LOCATION
+================================ */
+
+.current-btn {
+    margin-top: 17px;
+    width: 100%;
+    padding: 14px;
+    background: var(--green);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.current-btn:hover {
+    background: var(--green-dark);
+}
+
+/* ==============================
+   INFORMATION
+================================ */
+
+.info {
+    margin-top: 23px;
+    padding: 18px 5px 5px;
+    border-top: 1px solid var(--border);
+}
+
+.info h3 {
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.info p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2.2;
+}
+
+/* ==============================
+   FOOTER
+================================ */
+
+footer {
+    text-align: center;
+    padding: 10px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 800px) {
+
+    .header {
+        height: 65px;
+        padding: 0 15px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .login-btn {
+        padding: 9px 17px;
+        font-size: 12px;
+    }
+
+    .main {
+        display: flex;
+        flex-direction: column;
+        direction: rtl;
+        height: auto;
+        min-height: 0;
+        padding: 12px;
+        gap: 14px;
+    }
+
+    .sidebar {
+        order: 1;
+        width: 100%;
+        padding: 19px;
+        overflow: visible;
+    }
+
+    .sidebar h1 {
+        font-size: 21px;
+    }
+
+    .map-section {
+        order: 2;
+        width: 100%;
+        height: 55vh;
+        min-height: 350px;
+    }
+
+    #map {
+        height: 100%;
+        min-height: 350px;
+    }
+
+    .info {
+        margin-top: 20px;
+    }
+
+    footer {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .sidebar {
+        padding: 15px;
+    }
+
+    .sidebar h1 {
+        font-size: 19px;
+    }
+
+    .fare-price strong {
+        font-size: 25px;
+    }
+
+}
