@@ -1,156 +1,167 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa-AF" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ONLINE SHOP | Creative Studio</title>
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>اِسمد | درخواست سفر شهری</title>
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <header class="header">
-    <a href="#" class="logo">ONLINE<span>SHOP.</span></a>
+    <!-- Header -->
+    <header class="header">
 
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#services">Services</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#contact">Contact</a>
-    </nav>
+        <div class="logo">
+            <span class="logo-icon">📍</span>
+            <span>اِسمد</span>
+        </div>
 
-    <button class="cart-button" onclick="showCart()">
-      BAG (<span id="cart-count">0</span>)
-    </button>
-  </header>
+        <nav>
+            <a href="#">خانه</a>
+            <a href="#">درباره ما</a>
+            <a href="#">تماس با ما</a>
+        </nav>
 
-  <div class="gold-particles" aria-hidden="true"></div>
-    <p class="subtitle">PREMIUM GRAPHIC DESIGN STUDIO</p>
+        <button class="login-btn">ورود</button>
 
-    <h1>Make Your Brand<br>
-      <span>Unforgettable.</span>
-    </h1>
+    </header>
 
-    <p class="description">
-      We create premium visual identities
-      for ambitious brands.
-    </p>
-    <div class="hero-visual">
-  <div class="gold-orb">
-    <div class="orb-shine"></div>
-  </div>
-  <div class="orbit orbit-a"></div>
-  <div class="orbit orbit-b"></div>
-  <span class="visual-label">CREATIVE ENERGY / 001</span>
-</div>
 
-    <a href="#services" class="main-button">
-      Explore Services ↗
-    </a>
-  </section><!-- PORTFOLIO SECTION -->
+    <!-- Main -->
+    <main class="main">
 
-<section class="portfolio" id="portfolio">
+        <!-- Map -->
+        <section class="map-section">
 
-  <div class="portfolio-heading">
-    <span class="subtitle">OUR CREATIVE WORK</span>
-    <h2>Selected <span>Projects.</span></h2>
-    <p>Creative ideas transformed into unforgettable designs.</p>
-  </div>
+            <div id="map"></div>
 
-  <div class="portfolio-filters">
-    <button class="filter-btn active" data-filter="all">All Works</button>
-    <button class="filter-btn" data-filter="branding">Branding</button>
-    <button class="filter-btn" data-filter="social">Social Media</button>
-    <button class="filter-btn" data-filter="poster">Posters</button>
-  </div>
+            <div class="map-label">
+                نقشه آنلاین
+            </div>
 
-  <div class="portfolio-grid">
+        </section>
 
-    <article class="portfolio-card" data-category="branding">
-      <div class="project-art art-one">
-        <span>NOIR</span>
-        <small>PREMIUM BRAND IDENTITY</small>
-      </div>
-      <div class="project-info">
-        <span>01 / BRANDING</span>
-        <h3>Noir Identity</h3>
-        <p>Luxury brand identity design.</p>
-      </div>
-    </article>
 
-    <article class="portfolio-card" data-category="social">
-      <div class="project-art art-two">
-        <span>CREATE.</span>
-        <small>YOUR DIGITAL WORLD</small>
-      </div>
-      <div class="project-info">
-        <span>02 / SOCIAL MEDIA</span>
-        <h3>Creative Campaign</h3>
-        <p>Modern social media visuals.</p>
-      </div>
-    </article>
+        <!-- Sidebar -->
+        <aside class="sidebar">
 
-    <article class="portfolio-card" data-category="poster">
-      <div class="project-art art-three">
-        <span>BE<br>ICONIC.</span>
-        <small>DESIGN WITHOUT LIMITS</small>
-      </div>
-      <div class="project-info">
-        <span>03 / POSTER</span>
-        <h3>Iconic Poster</h3>
-        <p>Bold and artistic poster design.</p>
-      </div>
-    </article>
+            <div class="sidebar-heading">
+                <h1>کجا ماخاین بورید؟</h1>
 
-  </div>
-</section>
+                <p>
+                    مکان مورد نظر خوده روی نقشه پیدا کنید.
+                </p>
+            </div>
 
-  <section class="services" id="services">
-    <p class="subtitle">WHAT WE DO</p>
-    <h2>Our Services</h2>
 
-    <div class="service-grid">
+            <!-- Search -->
+            <div class="search-box">
 
-      <div class="service-card">
-        <h3>Logo Design</h3>
-        <p>Professional brand identity.</p>
-        <strong>€149</strong>
-        <button onclick="addToCart('Logo Design',149)">
-          Add to Bag +
-        </button>
-      </div>
+                <input
+                    id="searchInput"
+                    type="text"
+                    placeholder="نام مکان خوده انتخاب کنید..."
+                >
 
-      <div class="service-card">
-        <h3>Social Media Design</h3>
-        <p>Creative social media graphics.</p>
-        <strong>€79</strong>
-        <button onclick="addToCart('Social Media Design',79)">
-          Add to Bag +
-        </button>
-      </div>
+                <button id="searchBtn">
+                    جستجو
+                </button>
 
-      <div class="service-card">
-        <h3>Poster Design</h3>
-        <p>Premium poster and campaign design.</p>
-        <strong>€99</strong>
-        <button onclick="addToCart('Poster Design',99)">
-          Add to Bag +
-        </button>
-      </div>
+            </div>
 
-    </div>
-  </section>
 
-  <section class="contact" id="contact">
-    <h2>Let's Create Something Great.</h2>
-    <a href="mailto:hello@onlineshop.studio">
-      Contact Us ↗
-    </a>
-  </section>
+            <!-- Fare Card -->
+            <div class="fare-card">
 
-  <footer>
-    © 2026 ONLINE SHOP. All Rights Reserved.
-  </footer>
+                <h3>محاسبه کرایه سفر</h3>
 
-  <script src="script.js"></script>
+                <div class="fare-distance">
+                    <span>فاصله سفر</span>
+
+                    <strong id="fareDistance">
+                        ۰ کیلومتر
+                    </strong>
+                </div>
+
+                <div class="fare-price">
+                    <strong id="fareAmount">
+                        ۰
+                    </strong>
+
+                    <span>افغانی</span>
+                </div>
+
+                <p class="fare-description">
+                    پیسه قابل پرداخت به راننده
+                </p>
+
+                <button id="travelBtn">
+                    درخواست سفر
+                </button>
+
+            </div>
+
+
+            <!-- Selected Location -->
+            <div class="location-card">
+
+                <div class="location-icon">
+                    📍
+                </div>
+
+                <div>
+                    <h3>موقعیت انتخابی</h3>
+
+                    <p id="locationText">
+                        مبدأ و مقصد انتخاب نشده‌اند
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Current Location -->
+            <button class="current-btn" id="currentBtn">
+                ◎ موقعیت فعلی من
+            </button>
+
+
+            <!-- Information -->
+            <div class="info">
+
+                <h3>به اِسمد خوش آمدید!</h3>
+
+                <p>
+                    سلام مه علیرضا یا علیه هستم سازنده ای سایت تکسی انلاین 
+                    با کرایه منسفانه
+            .
+                </p>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        سازنده علیرضایا علیه
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
+  
+     
