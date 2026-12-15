@@ -1,0 +1,124 @@
+
+/* تنظیمات کلی صفحه */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background: linear-gradient(135deg, #10152f, #30205b);
+    color: white;
+    min-height: 100vh;
+}
+
+/* محتوای اصلی */
+.container {
+    width: 90%;
+    max-width: 550px;
+    margin: 40px auto;
+}
+
+/* عنوان سایت */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #c4a7ff;
+    font-size: 27px;
+}
+
+header p {
+    color: #c5c5d8;
+}
+
+/* کارت اصلی */
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+.card h2 {
+    color: #c4a7ff;
+    margin-bottom: 20px;
+}
+
+/* نوشته های فرم */
+label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+/* کادرهای ورودی */
+input {
+    width: 100%;
+    padding: 13px;
+    border-radius: 10px;
+    border: 1px solid #62528d;
+    background: #1b2041;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #b18aff;
+    box-shadow: 0 0 8px #8c5cff;
+}
+
+/* دکمه محاسبه */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #7652e8, #b45be8);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px #7652e8;
+}
+
+/* نتیجه محاسبه */
+.result {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.08);
+    line-height: 2.2;
+    display: none;
+}
+
+footer {
+    text-align: center;
+    color: #aaa;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+/* مناسب موبایل */
+@media (max-width: 500px) {
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}
